@@ -1,0 +1,11 @@
+# On ignore tout, puis on autorise seulement ce qu'on publie.
+# Pour publier un fichier de plus : ajouter une ligne "!/nom_du_fichier".
+/*
+!/.gitignore
+!/README.md
+
+# Fichiers générés, jamais publiés
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
