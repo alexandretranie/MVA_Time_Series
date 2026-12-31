@@ -1,0 +1,20 @@
+[project]
+name = "ts2vec-gait"
+version = "0.1.0"
+description = "Mini-projet MVA ML for Time Series : TS2Vec (Yue et al., AAAI 2022) sur la marche humaine"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "numpy",
+    "scipy",
+    "pandas",
+    "scikit-learn",
+    "statsmodels",
+    "ruptures",
+    "matplotlib",
+    "ipykernel",
+    "nbconvert",
+]
+
+[tool.uv]
+package = false

@@ -4,6 +4,16 @@
 !/.gitignore
 !/README.md
 
+# Expériences : le notebook, son environnement et les scores sauvegardés
+!/code/
+/code/*
+!/code/AlexandreTranie_LouisAlmairac.ipynb
+!/code/pyproject.toml
+!/code/uv.lock
+!/code/results/
+/code/results/*
+!/code/results/*.json
+
 # Fichiers générés, jamais publiés
 __pycache__/
 .ipynb_checkpoints/
